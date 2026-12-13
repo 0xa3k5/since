@@ -4,6 +4,7 @@ playwright-report/
 apps/desktop/dist/
 apps/desktop/out/
 apps/web/dist/
+apps/web/.wrangler/
 apps/web/.astro/
 package-lock.json
 
